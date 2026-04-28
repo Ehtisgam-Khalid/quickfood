@@ -1,0 +1,275 @@
+{
+  "users": [
+    {
+      "uid": "7VZMFLbHji_Z5OnStUzAL",
+      "name": "ioioj",
+      "email": "ehtishamarain567@gmail.com",
+      "phone": "0312546886",
+      "password": "$2b$10$6VNPqK2nB1jI.k4nHUSolOoiGLAg7Ub.gD2w.K2f3eUfLVIIGClzC",
+      "role": "admin",
+      "verified": true,
+      "createdAt": "2026-04-28T12:15:28.501Z"
+    },
+    {
+      "uid": "JITADmFHk0lcxKV3xCQmD",
+      "name": "sham",
+      "email": "ehtishamarain@gmail.com",
+      "phone": "03142033354",
+      "password": "$2b$10$8GD7dfQ0LEaMwXh/25EXs.18AFbWlCv.tvjRYgub6YSt8o4Kow4lW",
+      "role": "user",
+      "verified": true,
+      "createdAt": "2026-04-28T12:44:03.706Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Seekh Kabab",
+      "price": 12.99,
+      "description": "Juicy minced beef skewers grilled over charcoal.",
+      "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "1"
+    },
+    {
+      "id": "2",
+      "title": "Bihari Tikka",
+      "price": 15.49,
+      "description": "Tender beef pieces marinated in traditional Bihari spices.",
+      "image": "https://images.unsplash.com/photo-1544026074-633ca5e0d494?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "1"
+    },
+    {
+      "id": "3",
+      "title": "Malai Boti",
+      "price": 13.99,
+      "description": "Creamy chicken skewers grilled to perfection.",
+      "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "1"
+    },
+    {
+      "id": "4",
+      "title": "Kabab Platter",
+      "price": 24.99,
+      "description": "Mix of seekh kabab, reshmi kabab, and chapli kabab.",
+      "image": "https://images.unsplash.com/photo-1514326640560-7d06307a0db4?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "1"
+    },
+    {
+      "id": "5",
+      "title": "Grilled Chops",
+      "price": 18.99,
+      "description": "Spicy lamb chops grilled with herb butter.",
+      "image": "https://images.unsplash.com/photo-1602491453631-e2a5ad90a131?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "1"
+    },
+    {
+      "id": "6",
+      "title": "Chicken Biryani",
+      "price": 10.99,
+      "description": "Aromatic basmati rice with spicy chicken and saffron.",
+      "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "2"
+    },
+    {
+      "id": "7",
+      "title": "Mutton Karahi",
+      "price": 22.99,
+      "description": "Traditional wok-cooked mutton with ginger and tomatoes.",
+      "image": "https://images.unsplash.com/photo-1606471191946-45ef4811c7f4?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "2"
+    },
+    {
+      "id": "8",
+      "title": "Nihari",
+      "price": 14.99,
+      "description": "Slow-cooked beef stew with rich bone marrow gravy.",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "2"
+    },
+    {
+      "id": "9",
+      "title": "Palak Paneer",
+      "price": 9.99,
+      "description": "Creamy spinach curry with soft cottage cheese cubes.",
+      "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "2"
+    },
+    {
+      "id": "10",
+      "title": "Butter Naan",
+      "price": 2.49,
+      "description": "Freshly baked clay oven bread with butter topping.",
+      "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "2"
+    },
+    {
+      "id": "11",
+      "title": "Zinger Burger",
+      "price": 8.99,
+      "description": "Crispy fried chicken fillet with secret spicy mayo.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "3"
+    },
+    {
+      "id": "12",
+      "title": "Chicken Pizza",
+      "price": 16.99,
+      "description": "Fajita chicken, onions, and bell peppers on mozzarella.",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=1000",
+      "categoryId": "3"
+    },
+    {
+      "id": "13",
+      "title": "Loaded Fries",
+      "price": 7.49,
+      "description": "Crinkle fries topped with cheese sauce and jalapenos.",
+      "image": "https://images.unsplash.com/photo-1585109649139-366815a0d713?auto=format&fit=crop&q=80&w=1000",
+      "categoryId": "3"
+    },
+    {
+      "id": "14",
+      "title": "Beef Smash Burger",
+      "price": 11.99,
+      "description": "Double beef patty with caramelized onions and cheddar.",
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&q=80&w=1000",
+      "categoryId": "3"
+    },
+    {
+      "id": "15",
+      "title": "Chicken Nuggets",
+      "price": 6.99,
+      "description": "10 pieces of crispy golden chicken nuggets with dip.",
+      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "3"
+    },
+    {
+      "id": "16",
+      "title": "Kung Pao Chicken",
+      "price": 13.99,
+      "description": "Spicy stir-fry chicken with peanuts and vegetables.",
+      "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&q=80&w=1000",
+      "categoryId": "4"
+    },
+    {
+      "id": "17",
+      "title": "Egg Fried Rice",
+      "price": 8.49,
+      "description": "Wok-tossed rice with eggs, peas, and spring onions.",
+      "image": "https://images.unsplash.com/photo-1626082896492-766af4eb9197?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "4"
+    },
+    {
+      "id": "18",
+      "title": "Chicken Chow Mein",
+      "price": 11.49,
+      "description": "Sizzling noodles with shredded chicken and soy sauce.",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&q=80&w=1000",
+      "categoryId": "4"
+    },
+    {
+      "id": "19",
+      "title": "Hot & Sour Soup",
+      "price": 5.99,
+      "description": "Classic Chinese soup with vinegar and chili oil.",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&q=80&w=1000",
+      "categoryId": "4"
+    },
+    {
+      "id": "20",
+      "title": "Manchurian",
+      "price": 12.99,
+      "description": "Chicken balls in spicy reddish thick gravy.",
+      "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "4"
+    },
+    {
+      "id": "21",
+      "title": "Gulab Jamun",
+      "price": 4.99,
+      "description": "Two warm syrup-soaked milk solid spheres.",
+      "image": "https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&q=80&w=1000",
+      "categoryId": "5"
+    },
+    {
+      "id": "22",
+      "title": "Chocolate Lava Cake",
+      "price": 7.99,
+      "description": "Moist cake with a molten chocolate center.",
+      "image": "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?q=80&w=1000&auto=format&fit=crop",
+      "categoryId": "5"
+    },
+    {
+      "id": "23",
+      "title": "Kulfi Falooda",
+      "price": 6.49,
+      "description": "Traditional ice cream with vermicelli and basil seeds.",
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&q=80&w=1000",
+      "categoryId": "5"
+    },
+    {
+      "id": "24",
+      "title": "Tiramisu",
+      "price": 8.99,
+      "description": "Italian dessert with coffee-soaked ladyfingers.",
+      "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&q=80&w=1000",
+      "categoryId": "5"
+    },
+    {
+      "id": "25",
+      "title": "New York Cheesecake",
+      "price": 9.49,
+      "description": "Classic creamy cheesecake on graham cracker crust.",
+      "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&q=80&w=1000",
+      "categoryId": "5"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "BBQ"
+    },
+    {
+      "id": "2",
+      "name": "Desi"
+    },
+    {
+      "id": "3",
+      "name": "Fast Food"
+    },
+    {
+      "id": "4",
+      "name": "Chinese"
+    },
+    {
+      "id": "5",
+      "name": "Desserts"
+    }
+  ],
+  "orders": [
+    {
+      "id": "order_sample_1",
+      "userId": "7VZMFLbHji_Z5OnStUzAL",
+      "items": [
+        {
+          "productId": "1",
+          "title": "Seekh Kabab",
+          "price": 12.99,
+          "quantity": 2,
+          "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?q=80&w=1000&auto=format&fit=crop"
+        },
+        {
+          "productId": "6",
+          "title": "Chicken Biryani",
+          "price": 10.99,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=1000&auto=format&fit=crop"
+        }
+      ],
+      "total": 36.97,
+      "address": "123 Main St, Karachi",
+      "status": "pending",
+      "createdAt": "2026-04-28T12:45:00.000Z",
+      "updatedAt": "2026-04-28T12:45:00.000Z"
+    }
+  ]
+}
